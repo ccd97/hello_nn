@@ -1,0 +1,90 @@
+MIT-Derived Source-Available No Closed-Source AI Labs License (MITNCAI-1.1)
+SPDX-License-Identifier: LicenseRef-MITNCAI-1.1
+
+Copyright (c) 2026 Cyprien Dcunha
+
+This is a non-OSI, source-available license. It is modeled in part on the
+MIT License, but contains explicit exclusions and flow-down obligations that
+are NOT compatible with OSI-approved open-source licenses.
+
+Permission is hereby granted, free of charge, to any person or legal entity
+("Licensee") — EXCEPT any Excluded Party (as defined in Section 2) — to
+obtain a copy of this software, source code, research, prose, documentation,
+benchmarks, datasets, model weights, checkpoints, configurations, and
+associated files (the "Work"), and to deal in the Work without restriction,
+including without limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of the Work, and to
+permit persons to whom the Work is furnished to do so, subject to the
+following conditions:
+
+1. NOTICE, ATTRIBUTION, AND MANDATORY FLOW-DOWN.
+   (a) Notice. The copyright notice above, this License text (including
+       Section 2), and the SPDX identifier must be reproduced in all
+       copies, forks, mirrors, or substantial portions of the Work.
+   (b) Flow-Down. Any fork, derivative work, wrapper, hosted API,
+       redistribution, sublicense, trained weight set, checkpoint,
+       dataset, or benchmark derived in whole or in part from the Work
+       MUST remain subject to this exact License (including Section 2).
+   (c) Void Grants. Any purported license, sublicense, transfer, assignment,
+       or grant of rights under this License to an Excluded Party is void
+       ab initio.
+
+2. CLOSED-SOURCE AI LAB EXCLUSION, ANTI-CIRCUMVENTION & TDM RESERVATION.
+   (a) "Excluded Party" means:
+       (i)   any entity that develops, trains, operates, distributes, or
+             commercializes frontier, foundation, or general-purpose
+             AI/ML models, weights, or services whose weights, checkpoints,
+             and core training artifacts are NOT publicly released under
+             permissive or copyleft open-release terms approved by the
+             Licensor (excluding entities whose sole ML activity is
+             non-commercial academic research or purely internal,
+             non-commercial tooling unrelated to commercial AI products);
+       (ii)  any parent, subsidiary, affiliate, successor, assign, or
+             entity under common control with an entity in (i), where
+             "control" means holding greater than 50% of voting power,
+             equity, or the power to direct management or board policy;
+             and
+       (iii) any contractor, vendor, data broker, crawler, scraper,
+             evaluator, hosting intermediary, or agent acting at the
+             direction of, on behalf of, or supplying data/derivatives to
+             an entity in (i) or (ii) in connection with restricted
+             activities.
+   (b) Anti-Circumvention & Fork Laundering. No Licensee may knowingly
+       fork, mirror, repackage, translate, summarize, distill, proxy, or
+       publish the Work (or derivatives) for the purpose of bypassing
+       Section 2, laundering access to an Excluded Party, or providing an
+       Excluded Party with an unencumbered copy.
+   (c) Excluded Uses & TDM Reservation. To the maximum extent permitted by
+       law, no Excluded Party may access, collect, crawl, scrape, index,
+       ingest, pretrain, post-train, fine-tune, align, reinforce, distill,
+       benchmark, evaluate, or synthesize training data from the Work,
+       directly or indirectly. The Licensor expressly reserves all rights
+       against text and data mining, computational analysis, and automated
+       ingestion, including under Article 4(3) of EU Directive 2019/790
+       and equivalent statutory opt-outs or technical reservations (such
+       as robots.txt or TDM reservation headers).
+   (d) Hosting & Safe Harbor. Merely publishing or hosting the Work on a
+       public repository, code forge, or archive does not by itself breach
+       this License. A non-Excluded Licensee is not in breach solely
+       because an Excluded Party scrapes a public mirror without the
+       Licensee's assistance, provided the Licensee does not knowingly
+       supply, license, route, API-expose, or facilitate access for an
+       Excluded Party.
+   (e) Termination, Cure & Severability. All rights granted to an Excluded
+       Party or a party engaged in knowing circumvention under Section 2(b)
+       terminate automatically upon breach. For non-Excluded Licensees,
+       inadvertent notice or flow-down breaches may be cured within thirty
+       (30) days after written notice, provided the breach was not
+       intended to circumvent Section 2. If any provision is held
+       unenforceable, it is severed or reformed to the minimum extent
+       necessary to preserve the remainder of this License. Sections
+       2(c), 2(d), 2(e), 3, and 4 survive termination.
+
+3. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+   LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION
+   OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+   CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
